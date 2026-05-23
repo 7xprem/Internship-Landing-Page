@@ -1,0 +1,361 @@
+<html>
+<head>
+  <title>SpacECE India - Web Dev Internship</title>
+  <style>
+    {margin: 0; padding: 0;box-sizing: border-box;}
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;}
+    .navbar {
+      background-color: #1a73e8;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;}
+    .navbar .logo {
+      color: white;
+      font-size: 22px;
+      font-weight: bold;
+      text-decoration: none;}
+
+    .navbar ul{
+      list-style: none;
+      display: flex;
+      gap: 25px;}
+    .navbar ul li a{
+      color: white;
+      text-decoration: none;
+      font-size: 15px;}
+
+    .navbar ul li a:hover{
+      text-decoration: underline;}
+
+    .hero {
+      background-color: #e8f0fe;
+      padding: 70px 30px;
+      text-align: center;    }
+
+    .hero h1 {
+      font-size: 36px;
+      color: #1a73e8;
+      margin-bottom: 15px;}
+    .hero p {
+      font-size: 17px;
+      color: #555;
+      margin-bottom: 25px;}
+
+    .hero a {
+      background-color: #1a73e8;
+      color: white;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 15px;}
+    .about {
+      padding: 60px 30px;
+      max-width: 900px;
+      margin: 0 auto;}
+
+    .about h2{
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #1a73e8;}
+    .about p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 15px;}
+
+    .about ul {
+      padding-left: 20px;
+      margin-top: 10px;}
+
+    .about ul li {
+      font-size: 15px;
+      line-height: 2;
+      color: #444;}
+    .register {
+      background-color: #f5f5f5;
+      padding: 60px 30px;}
+    .register h2 {
+      text-align: center;
+      font-size: 28px;
+      color: #1a73e8;
+      margin-bottom: 30px;}
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border: 1px solid #ddd;
+      border-radius: 6px;}
+
+    .form-group {margin-bottom: 18px;}
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+      font-weight: bold;}
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;}
+
+    .form-group textarea {
+      height: 90px;
+      resize: vertical;}
+
+    .error-text {
+      color: red;
+      font-size: 12px;
+      margin-top: 4px;
+      display: none;}
+
+    .submit-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;}
+
+    .success-box {
+      display: none;
+      background-color: #d4edda;
+      border: 1px solid #c3e6cb;
+      color: #155724;
+      padding: 15px;
+      border-radius: 4px;
+      margin-top: 20px;
+      text-align: center;}
+
+    .footer {
+      background-color: #222;
+      color: #ccc;
+      padding: 40px 30px;
+      text-align: center;}
+    .footer p {
+      font-size: 14px;
+      margin-bottom: 8px;}
+
+    .footer a {
+      color: #aaa;
+      text-decoration: none;}
+
+    @media (max-width: 600px) {
+      .navbar {flex-direction: column;gap: 12px;}
+
+      .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;}
+
+      .hero h1 {font-size: 26px;}
+    
+    
+    }
+  </style>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <a href="#" class="logo">SpacECE India</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#register">Register</a></li>
+    <li><a href="#footer">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>Web Development Internship 2025</h1>
+  <p>A 4-week online internship program by SpacECE India Foundation. Build real projects and earn a certificate.</p>
+  <a href="#register">Apply Now</a>
+</div>
+
+<!-- About -->
+<div class="about" id="about">
+  <h2>About the Internship</h2>
+  <p>SpacECE India Foundation is offering a free web development internship for students and freshers who want to learn practical skills. This is a remote program where you will work on real projects under mentor guidance.</p>
+  <p>The program covers the basics of web development including HTML, CSS, and JavaScript. By the end of the internship you will have at least one project ready for your portfolio.</p>
+  <p><strong>What you will get:</strong></p>
+  <ul>
+    <li>Certificate of completion</li>
+    <li>Mentor feedback on your projects</li>
+    <li>Letter of recommendation (top performers)</li>
+    <li>Portfolio-ready project experience</li>
+  </ul>
+  <br>
+  <p><strong>Duration:</strong> 4 Weeks &nbsp;|&nbsp; <strong>Mode:</strong> Online &nbsp;|&nbsp; <strong>Fee:</strong> Free &nbsp;|&nbsp; <strong>Start:</strong> June 1, 2025</p>
+</div>
+
+<!-- Register -->
+<div class="register" id="register">
+  <h2>Registration Form</h2>
+  <form id="regForm">
+
+    <div class="form-group">
+      <label for="fname">First Name *</label>
+      <input type="text" id="fname" placeholder="Enter your first name">
+      <div class="error-text" id="fname-err">First name is required.</div>
+    </div>
+
+    <div class="form-group">
+      <label for="lname">Last Name *</label>
+      <input type="text" id="lname" placeholder="Enter your last name">
+      <div class="error-text" id="lname-err">Last name is required.</div>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address *</label>
+      <input type="email" id="email" placeholder="example@gmail.com">
+      <div class="error-text" id="email-err">Enter a valid email address.</div>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number *</label>
+      <input type="text" id="phone" placeholder="10 digit number">
+      <div class="error-text" id="phone-err">Enter a valid 10 digit phone number.</div>
+    </div>
+
+    <div class="form-group">
+      <label for="college">College Name *</label>
+      <input type="text" id="college" placeholder="Your college or institute">
+      <div class="error-text" id="college-err">College name is required.</div>
+    </div>
+
+    <div class="form-group">
+      <label for="year">Current Year *</label>
+      <select id="year">
+        <option value="">-- Select --</option>
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+        <option>Graduated</option>
+      </select>
+      <div class="error-text" id="year-err">Please select your year.</div>
+    </div>
+
+    <div class="form-group">
+      <label for="branch">Branch *</label>
+      <input type="text" id="branch" placeholder="e.g. Computer Science">
+      <div class="error-text" id="branch-err">Branch is required.</div>
+    </div>
+
+    <div class="form-group">
+      <label for="why">Why do you want to join? *</label>
+      <textarea id="why" placeholder="Write a few lines about your interest..."></textarea>
+      <div class="error-text" id="why-err">Please write at least 20 characters.</div>
+    </div>
+
+    <div class="form-group">
+      <input type="checkbox" id="terms">
+      <label for="terms" style="display:inline; font-weight:normal;">
+        I agree to the terms and conditions
+      </label>
+      <div class="error-text" id="terms-err">You must agree to continue.</div>
+    </div>
+
+    <br>
+    <button type="submit" class="submit-btn">Submit</button>
+
+    <div class="success-box" id="successBox">
+      Registration successful! We will contact you on your email within 24 hours.
+    </div>
+
+  </form>
+</div>
+
+<!-- Footer -->
+<div class="footer" id="footer">
+  <p><strong style="color:white;">SpacECE India Foundation</strong></p>
+  <p>Email: <a href="mailto:info@spacece.in">info@spacece.in</a></p>
+  <p>Follow us on LinkedIn and Instagram for updates.</p>
+  <br>
+  <p style="font-size:13px;">© 2025 SpacECE India Foundation. All rights reserved.</p>
+</div>
+
+<script>
+  document.getElementById('regForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    var valid = true;
+
+    var fname = document.getElementById('fname').value.trim();
+    if (fname == '') {document.getElementById('fname-err').style.display = 'block';
+      valid = false;
+    } else {document.getElementById('fname-err').style.display = 'none';}
+
+
+    var lname = document.getElementById('lname').value.trim();
+    if (lname == '') {document.getElementById('lname-err').style.display = 'block';
+      valid = false;
+    } else {document.getElementById('lname-err').style.display = 'none';}
+    var email = document.getElementById('email').value.trim();
+
+
+
+    if (email == '' || email.indexOf('@') == -1) {document.getElementById('email-err').style.display = 'block';
+      valid = false;
+    } else {document.getElementById('email-err').style.display = 'none';}
+
+
+
+    var phone = document.getElementById('phone').value.trim();
+    if (phone.length != 10 || isNaN(phone)) {document.getElementById('phone-err').style.display = 'block';
+      valid = false;
+    } else {document.getElementById('phone-err').style.display = 'none';}
+
+
+
+    var college = document.getElementById('college').value.trim();
+    if (college == '') {document.getElementById('college-err').style.display = 'block';
+      valid = false;
+    } else {document.getElementById('college-err').style.display = 'none';}
+
+
+
+    var year = document.getElementById('year').value;
+    if (year == '') {document.getElementById('year-err').style.display = 'block';
+      valid = false;
+    } else { document.getElementById('year-err').style.display = 'none'; }
+
+
+
+    var branch = document.getElementById('branch').value.trim();
+    if (branch == '') {document.getElementById('branch-err').style.display = 'block';
+      valid = false;
+    } else {
+      document.getElementById('branch-err').style.display = 'none';}
+
+
+
+    var why = document.getElementById('why').value.trim();
+    if (why.length < 20) {document.getElementById('why-err').style.display = 'block';
+      valid = false;
+    } else {
+      document.getElementById('why-err').style.display = 'none';}
+    var terms = document.getElementById('terms').checked;
+    if (!terms) {document.getElementById('terms-err').style.display = 'block';
+      valid = false;
+    } else {document.getElementById('terms-err').style.display = 'none';}
+    if (valid == true) {document.getElementById('successBox').style.display = 'block';
+      document.getElementById('regForm').reset();}
+
+  }
+  
+  );
+</script>
+
+</body>
+</html>
